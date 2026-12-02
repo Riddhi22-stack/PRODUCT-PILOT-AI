@@ -1,0 +1,2 @@
+feedback_id,feedback,sentiment,issue_category,pain_point,evidence,recommendations,success_metric
+F010,"The app is useful, but order status updates are unreliable.",mixed,delivery_tracking,Order status updates are unreliable.,"The app is useful, but order status updates are unreliable.",Improve real-time integration with logistics partners to ensure accurate tracking data. | Implement automated push notifications when an order status changes.,Percentage of order status updates delivered accurately in real-time.
